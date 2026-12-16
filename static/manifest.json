@@ -1,0 +1,13 @@
+{
+    "name": "Dylan's Funky ToDo Appstrviganza!",
+    "short_name": "ToDo!APP!",
+    "start_url": "/",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "ToDo.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ]
+}
